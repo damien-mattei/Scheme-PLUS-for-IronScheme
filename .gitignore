@@ -1,0 +1,6 @@
+compiled/
+.ironscheme
+tests/.out/
+examples/output_files_directory/
+examples/benchmarks/.bench/
+examples/benchmarks/r7rs/.bench/

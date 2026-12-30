@@ -1,0 +1,10 @@
+;; imports all the libraries of Scheme+ , for tools/compile-libraries.sps
+(import (only (rnrs) list) (Scheme+)
+	(only (SRFI-105 parser-common) write-form)
+	(only (SRFI-105 SRFI-105-curly-infix) curly-infix-read)
+	(only (SRFI-110 kernel))
+	(only (Scheme+ ironscheme-source-text))
+	(only (Scheme+ infix-prefix)) (only (Scheme+ exponential)) (only (Scheme+ set-values-plus)) (only (Scheme+ infix))
+	(only (Scheme+ replace)) (only (Scheme+ when-unless))
+	(only (tests rackunit)))
+(list)
